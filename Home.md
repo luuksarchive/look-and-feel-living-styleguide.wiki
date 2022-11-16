@@ -1,4 +1,1 @@
 Welcome to the look-and-feel-living-styleguide wiki!
-
-
-https://miro.com/app/board/uXjVPEc2Rbc=/
