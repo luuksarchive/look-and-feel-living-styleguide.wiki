@@ -36,9 +36,17 @@ De media query:
     }
   }
 ```
+Het mooie is dat de code van de knoppen en de formulieren allemaal op de webpagina's staat. Ik vond het wel lastig om de code goed in de `<pre>` en `<code>` tags te zetten. Voor één regel is het prima maar zodra je meerdere regels hebt die inspringen wordt het lastig. De `<pre>` tags nemen alles heel letterlijk en dus ook de tabjes. Hoe ik dit heb opgelost is doormiddel van lege commentaar blokjes. Er is hoogstwaarschijnlijk een betere manier om dit te doen maar dit was mijn oplossing.
+
+```
+<!--			-->.white-btn {
+<!--			-->	background-color: white;
+<!--			-->	color: #5052c9;
+<!--			-->}
+```
 
 ## 📯 Testen
-
+Ik heb de website op de mobiele versies getest en omdat het ontwerp zo simpel is kan er weinig fout gaan. Zoals ik eerder al zei komen de twee content blokken onder elkaar te vallen wanneer het breakpoint geactiveerd wordt. Ik heb het al even in het stukje van bouwen bescreven maar ik heb een tijdje zitten spelen met de `<pre>` tags. Er zat veel te veel spacing in en dat heb ik opgelost.
 
 ## 📯 Integreren
-Via github ben ik in mijn eigen bestand gaan werken. Daarna heb ik het met het groepje gecombineerd. Doormiddel van stackoverflow heb ik heel veel informatie over de `<pre>` en `<code>` kunnen vinden. 
+Via GitHub ben ik in mijn eigen bestand gaan werken. Daarna heb ik het met het groepje gecombineerd. Doormiddel van stackoverflow heb ik heel veel informatie over de `<pre>` en `<code>` kunnen vinden. 
