@@ -1,0 +1,3 @@
+- Projectboard
+- Design opnieuw tekenen & figma
+- Vaste layout
