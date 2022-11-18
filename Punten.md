@@ -1,3 +1,4 @@
 - Projectboard
 - Design opnieuw tekenen & figma
 - Vaste layout
+- Single page app
