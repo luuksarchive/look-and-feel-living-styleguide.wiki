@@ -50,5 +50,3 @@ Ik heb de website op de mobiele versies getest en omdat het ontwerp zo simpel is
 
 ### 📯 Integreren
 Via GitHub ben ik in mijn eigen bestand gaan werken. Daarna heb ik het met het groepje gecombineerd. Doormiddel van stackoverflow heb ik heel veel informatie over de `<pre>` en `<code>` kunnen vinden. 
-
-## Custom properties
